@@ -1,0 +1,6 @@
+# Конфиг с токенами — не пушить
+opencode.json
+
+# System files
+.DS_Store
+Thumbs.db
